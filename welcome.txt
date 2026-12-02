@@ -47,3 +47,6 @@ git branch -m new-branch-name //rename the existing branch with new name
 
 
 git merge branch-name
+
+git push 
+git push --set-upstream origin branch-name
