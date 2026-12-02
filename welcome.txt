@@ -1,3 +1,10 @@
 welcome to GIT chubb
 
 //git add -- working to staging directory
+
+git init
+git status
+git add .
+git commit -m"..."
+git log and git log --oneline
+git show
