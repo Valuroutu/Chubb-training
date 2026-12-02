@@ -1,0 +1,3 @@
+welcome to GIT chubb
+
+//git add -- working to staging directory
