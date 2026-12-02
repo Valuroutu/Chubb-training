@@ -50,3 +50,19 @@ git merge branch-name
 git branch -d branch-name   to delete a branch
 git push 
 git push --set-upstream origin branch-name
+git log --oneline --graph --all
+
+git push -u origin main
+
+git pull origin  ----pull latest changes
+
+git clone --------------
+
+git fetch origin
+
+git stash
+
+git stash pop ----get already stashed work back
+
+git stash list
+
