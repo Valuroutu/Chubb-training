@@ -9,3 +9,44 @@ git commit -m"..."
 git log and git log --oneline
 git show
 git diff (before commit)
+echo "my name is santosh" | git hash-object --stdin -w
+git cat-file -p (hashcode)  will give content
+git cat-file -t (hashcode)  will give type of object(blob)
+git cat-file -s (hashcode)  will give size of content
+
+Blob-file content only 
+Tree-store folder structure
+commit-contains versioning
+Annotated-pointer to point commits done recently
+
+
+
+git hash-object -w  file-1.txt  
+git cat-file -p d4b4f36fca5e4c9c10b549349092b01da0da3276                          
+
+
+cat treefile.txt | git mktree
+
+
+git branch -vv  --to see branch we are working
+
+
+commit->tree->blob
+
+git branch dev
+
+git switch dev
+
+git switch -c feature-branch
+
+
+echo "...."> filename.txt
+echo "....">> filename.txt  to add more
+
+git branch -m new-branch-name //rename the existing branch with new name
+
+
+git merge branch-name
+git branch -d branch-name   to delete a branch
+git push 
+git push --set-upstream origin branch-name
